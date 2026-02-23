@@ -1,0 +1,7 @@
+pandas
+numpy
+pybaseball
+matplotlib
+seaborn
+scipy
+jupyter
